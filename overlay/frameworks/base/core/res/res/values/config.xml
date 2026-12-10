@@ -2,4 +2,6 @@
 <resources>
     <!-- Back, Home and Recents are on screen on the Wi-Fi LG G Pad 8.3. -->
     <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_lidControlsSleep">true</bool>
+    <bool name="config_supportDoubleTapWake">true</bool>
 </resources>
